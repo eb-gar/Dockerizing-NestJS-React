@@ -31,7 +31,7 @@ Docker Compose es una herramienta versátil que te permite definir y gestionar a
 
 El uso compartido de recursos entre orígenes (CORS) es un mecanismo para integrar aplicaciones. CORS define una forma con la que las aplicaciones web clientes cargadas en un dominio pueden interactuar con los recursos de un dominio distinto. Esto resulta útil porque las aplicaciones complejas suelen hacer referencia a API y recursos de terceros en el código del cliente. Por ejemplo, la aplicación puede utilizar su navegador para extraer videos de la API de una plataforma de video, utilizar fuentes de una biblioteca pública de fuentes o mostrar datos meteorológicos de una base de datos meteorológica nacional. CORS permite que el navegador del cliente compruebe con los servidores de terceros si la solicitud está autorizada antes de realizar cualquier transferencia de datos.
 
-<p align="center"> <img src="images/1.webp" width="800px"> </p>
+<p align="center"> <img src="images/1.webp" width="500px"> </p>
 
 ## **4. Conocimientos previos**
 
